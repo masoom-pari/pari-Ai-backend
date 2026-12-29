@@ -22,7 +22,8 @@ public class AiReviewService {
             : req.language();
      if(apiKey == null || apiKey.isBlank()){
          return new ReviewResponse(
-                 " uick static check completredfor" + lang +"snippet(DemoFallback mode).",
+                 " quick static check completed"
+                         + lang +"snippet(DemoFallback mode).",
                  List.of(
                          "verify null checks and exception handling ." ,
                          "Ensure class / method name follow clean conversations.",
