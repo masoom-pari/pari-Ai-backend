@@ -2,7 +2,7 @@ FROM eclipse-temurin:21-jdk AS build
 
 WORKDIR /app
 COPY . .
-RUN mvn clean package -DskipTests
+RUN chmod +x mnvw && ./mnvw clean package -DskipTests
 
 FROM eclipse-temurin:21-jdk
 WORKDIR /app
